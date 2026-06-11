@@ -1,0 +1,18 @@
+1. Banco de Dados (MySQL / XAMPP)
+Junto com o projeto e os códigos, também está disponível o arquivo "script_banco.sql". Basta executá-lo no seu phpMyAdmin para que ele crie a base de dados "provaA1" e a tabela "Lampada".
+
+2. Credenciais de Conexão
+Na camada DAL (Conexao.java), mantive a configuração padrão de fábrica do XAMPP para facilitar:
+
+    Usuário: root
+
+    Senha: [em branco]
+
+    Porta: 3306
+    Caso o seu MySQL local possua uma senha diferente, por favor, altere a variável PASS na classe Conexao.
+
+3. Driver JDBC (O Tradutor)
+Para evitar problemas de build path, coloquei o arquivo do driver (mysql-connector-j) dentro de uma pasta chamada "/lib" no próprio projeto.
+
+4. Versão do Java
+Este projeto foi desenvolvido e compilado utilizando o Java 21.

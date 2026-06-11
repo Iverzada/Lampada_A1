@@ -1,0 +1,9 @@
+CREATE DATABASE provaA1;
+
+USE provaA1;
+
+CREATE TABLE Lampada (
+    lamID INT AUTO_INCREMENT PRIMARY KEY,
+    lamFabricante VARCHAR(255) NOT NULL,
+    lamModelo VARCHAR(255) NOT NULL
+);
